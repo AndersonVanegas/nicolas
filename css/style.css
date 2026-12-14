@@ -1,72 +1,188 @@
 
+/* Estilos generales */
 body {
-    font-family: Arial;
+    font-family: Arial, sans-serif;
     background-color: #F1F5F9;
+    color: #1E293B;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Encabezado y navegación */
+header {
+    background-color: #172F4F;
+    color: #FFFFFF;
+    padding: 24px 40px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 32px;
+    font-weight: 700;
+    margin: 0 0 12px;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 28px;
+}
+
+nav a {
+    color: #E2E8F0;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 6px 4px;
+    cursor: pointer;
+}
+
+nav a:hover {
+    color: #38BDF8;
+}
+
+/* Sección principal */
+main {
+    background-image:
+        linear-gradient(rgba(15, 23, 42, 0.72), rgba(15, 23, 42, 0.72)),
+        url("https://www.osxcar.com/images/hero/heading_image_project.webp");
+    background-size: cover;
+    background-position: center;
+    color: #FFFFFF;
+    text-align: center;
+    padding: 110px 60px;
+}
+
+main h2 {
+    font-size: 38px;
+    font-weight: 700;
+    margin: 0 0 18px;
+}
+
+main p {
+    font-size: 18px;
     margin: 0;
 }
 
-header {
-    background-color: #1E3A5F;
-    color: white;
-    padding: 20px;
-    text-align: center;
-}
-main {
-    background-image: 
-        linear-gradient(rgba(15, 23, 42, 0.65), rgba(15, 23, 42, 0.65)),
-        url("https://www.osxcar.com/images/hero/heading_image_project.webp");
-
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-
-    color: white;
-    text-align: center;
-    padding: 100px 60px;
-}
-.tarjeta img{
-    width: 100px;
-    height: 100px;
-}
-nav a {
-    color: #E2E8F0;
-    margin: 10px;
-}
-
-main {
-    background-color: #FFFFFF;
-    text-align: center;
-    padding: 60px;
-}
-
-button {
-    background-color: #0EA5E9;
-    color: white;
-    padding: 12px;
-    border: none;
-}
-
+/* Secciones y tarjetas */
 section {
     text-align: center;
-    padding: 30px;
+    padding: 50px 30px;
+}
+
+section h2 {
+    color: #172F4F;
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0 0 28px;
+}
+
+section p {
+    font-size: 16px;
+    color: #475569;
 }
 
 .tarjetas {
     display: flex;
+    flex-direction: row;
     justify-content: center;
-    gap: 20px;
+    align-items: stretch;
+    gap: 24px;
 }
 
 .tarjeta {
     background-color: #FFFFFF;
-    padding: 20px;
-    border: 1px solid #CBD5E1;
+    padding: 24px;
+    border: 1px solid #DCE4EE;
+    border-radius: 12px;
+    box-shadow: 0 5px 16px rgba(15, 23, 42, 0.08);
     width: 200px;
 }
 
+.tarjeta h3 {
+    color: #1E3A5F;
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0 0 16px;
+}
+
+.tarjeta img {
+    width: 150px;
+    height: 150px;
+}
+
+.tarjeta p {
+    color: #334155;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+/* Botones */
+button {
+    background-color: #0284C7;
+    color: #FFFFFF;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0369A1;
+}
+
+/* Formulario de contacto */
+form {
+    background-color: #FFFFFF;
+    border: 1px solid #DCE4EE;
+    border-radius: 12px;
+    box-shadow: 0 5px 16px rgba(15, 23, 42, 0.08);
+    padding: 30px;
+    width: 380px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+form p {
+    margin: 0 0 18px;
+}
+
+form label {
+    color: #1E3A5F;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+form input,
+form textarea {
+    width: 340px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    color: #1E293B;
+    background-color: #F8FAFC;
+    padding: 11px;
+    border: 1px solid #CBD5E1;
+    border-radius: 6px;
+}
+
+form textarea {
+    height: 120px;
+}
+
+/* Pie de página */
 footer {
     background-color: #0F172A;
-    color: white;
+    color: #E2E8F0;
     text-align: center;
-    padding: 15px;
+    padding: 22px;
+}
+
+footer p {
+    margin: 4px;
+    font-size: 14px;
 }
