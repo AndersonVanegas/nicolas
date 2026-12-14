@@ -1,65 +1,83 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Catálogo</title>
+    <title>Catálogo | ServiTech</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
-    <header>
-        <h1>MiSitio</h1>
-
-        <nav>
+    <header class="site-header">
+        <a class="brand" href="index.html">ServiTech<span>.</span></a>
+        <nav class="nav-menu" aria-label="Navegación principal">
             <a href="index.html">Inicio</a>
-            <a href="catalogo.html">Catálogo</a>
+            <a class="active" aria-current="page" href="catalogo.html">Catálogo</a>
             <a href="nosotros.html">Nosotros</a>
             <a href="contacto.html">Contacto</a>
         </nav>
     </header>
 
-    <main>
-        <h2>Nuestro catálogo</h2>
-
-        <p>
-            Explora nuestra variedad de productos y descubre
-            todo lo que tenemos disponible para ti.
-        </p>
+    <main class="hero hero--compact">
+        <div class="hero-content">
+            <span class="eyebrow">Productos seleccionados</span>
+            <h2>Encuentra lo que necesitas</h2>
+            <p>Explora una selección de accesorios, equipos y tecnología para tu espacio de trabajo o entretenimiento.</p>
+        </div>
     </main>
 
-    <section>
-        <h2>Productos disponibles</h2>
-
-        <div class="tarjetas">
-
-            <div class="tarjeta">
-                <h3>teclado gamer con luces rgb</h3>
-                <img src="https://pcgamermedellin.com/wp-content/uploads/2024/09/teclado-gamer-redragon-ziggs-k669-2.jpg" alt="">
-                <p>Precio: $50.000</p>
-                <button>Ver producto</button>
+    <section class="page-section">
+        <div class="section-inner">
+            <div class="section-heading">
+                <span class="section-kicker">Nuestro catálogo</span>
+                <h2>Productos destacados</h2>
+                <p>Conoce algunos de los productos disponibles.</p>
             </div>
 
-            <div class="tarjeta">
-                <h3>silla gamer</h3>
-                <img src="https://media.falabella.com/sodimacCO/905768_26/w=1500,h=1500" alt="">
-                <p>Precio: $200.000</p>
-                <button>Ver producto</button>
-            </div>
+            <div class="cards-grid">
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="https://pcgamermedellin.com/wp-content/uploads/2024/09/teclado-gamer-redragon-ziggs-k669-2.jpg" alt="Teclado gamer Redragon con iluminación RGB" loading="lazy">
+                    </div>
+                    <span class="product-category">Accesorios</span>
+                    <h3>Teclado gamer RGB</h3>
+                    <p class="product-description">Un teclado para complementar tu espacio de juego o trabajo.</p>
+                    <div class="product-bottom">
+                        <span class="product-price">$50.000</span>
+                        <a class="product-link" href="https://pcgamermedellin.com/wp-content/uploads/2024/09/teclado-gamer-redragon-ziggs-k669-2.jpg" target="_blank" rel="noopener noreferrer">Ver producto</a>
+                    </div>
+                </article>
 
-            <div class="tarjeta">
-                <h3>Playstation 5</h3>
-                <img src="https://http2.mlstatic.com/D_NQ_NP_879133-MLA99498593336_112025-O.webp" alt="">
-                <p>Precio: $2.000.000</p>
-                <button>Ver producto</button>
-            </div>
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="https://media.falabella.com/sodimacCO/905768_26/w=1500,h=1500" alt="Silla gamer" loading="lazy">
+                    </div>
+                    <span class="product-category">Mobiliario</span>
+                    <h3>Silla gamer</h3>
+                    <p class="product-description">Una opción para acompañar largas jornadas frente al computador.</p>
+                    <div class="product-bottom">
+                        <span class="product-price">$200.000</span>
+                        <a class="product-link" href="https://media.falabella.com/sodimacCO/905768_26/w=1500,h=1500" target="_blank" rel="noopener noreferrer">Ver producto</a>
+                    </div>
+                </article>
 
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="https://http2.mlstatic.com/D_NQ_NP_879133-MLA99498593336_112025-O.webp" alt="Consola PlayStation 5" loading="lazy">
+                    </div>
+                    <span class="product-category">Consolas</span>
+                    <h3>PlayStation 5</h3>
+                    <p class="product-description">Consola para disfrutar de experiencias de entretenimiento.</p>
+                    <div class="product-bottom">
+                        <span class="product-price">$2.000.000</span>
+                        <a class="product-link" href="https://http2.mlstatic.com/D_NQ_NP_879133-MLA99498593336_112025-O.webp" target="_blank" rel="noopener noreferrer">Ver producto</a>
+                    </div>
+                </article>
+            </div>
         </div>
     </section>
 
-    <footer>
-        <p>© 2026 MiSitio</p>
+    <footer class="site-footer">
+        <span class="footer-brand">ServiTech<span>.</span></span>
+        <p>© 2026 ServiTech. Hecho en Colombia.</p>
     </footer>
-
 </body>
 </html>
