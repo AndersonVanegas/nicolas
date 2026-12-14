@@ -1,64 +1,73 @@
-
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Contacto</title>
+    <title>Contacto | ServiTech</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-
-    <header>
-        <h1>MiSitio</h1>
-
-        <nav>
+    <header class="site-header">
+        <a class="brand" href="index.html">ServiTech<span>.</span></a>
+        <nav class="nav-menu" aria-label="Navegación principal">
             <a href="index.html">Inicio</a>
             <a href="catalogo.html">Catálogo</a>
             <a href="nosotros.html">Nosotros</a>
-            <a href="contacto.html">Contacto</a>
+            <a class="active" aria-current="page" href="contacto.html">Contacto</a>
         </nav>
     </header>
 
-    <main>
-        <h2>Contáctanos</h2>
-
-        <p>
-            ¿Tienes alguna pregunta o necesitas información?
-            Estamos aquí para ayudarte.
-        </p>
+    <main class="hero hero--compact">
+        <div class="hero-content">
+            <span class="eyebrow">Estamos para ayudarte</span>
+            <h2>Hablemos de lo que necesitas</h2>
+            <p>Envíanos tu consulta sobre nuestros productos o servicios tecnológicos.</p>
+        </div>
     </main>
 
-    <section>
-        <h2>Envíanos un mensaje</h2>
+    <section class="page-section">
+        <div class="section-inner contact-layout">
+            <div class="contact-copy">
+                <span class="section-kicker">Contacto</span>
+                <h2>Cuéntanos cómo podemos ayudarte</h2>
+                <p>Déjanos los detalles de tu consulta. Así podrás describir qué necesitas y qué tipo de solución estás buscando.</p>
 
-        <form>
-            <p>
-                <label>Nombre:</label><br>
-                <input type="text" placeholder="Escribe tu nombre">
-            </p>
+                <div class="info-card">
+                    <h3>¿Sobre qué puedes escribirnos?</h3>
+                    <p>Consultas sobre instalación de sistemas, mantenimiento de computadores, diseño web o productos del catálogo.</p>
+                </div>
+            </div>
 
-            <p>
-                <label>Correo electrónico:</label><br>
-                <input type="email" placeholder="Escribe tu correo">
-            </p>
+            <form class="contact-form">
+                <h3>Envíanos un mensaje</h3>
 
-            <p>
-                <label>Asunto:</label><br>
-                <input type="text" placeholder="Escribe el asunto">
-            </p>
+                <div class="form-field">
+                    <label for="nombre">Nombre</label>
+                    <input id="nombre" name="nombre" type="text" placeholder="Escribe tu nombre" required>
+                </div>
 
-            <p>
-                <label>Mensaje:</label><br>
-                <textarea placeholder="Escribe tu mensaje"></textarea>
-            </p>
+                <div class="form-field">
+                    <label for="correo">Correo electrónico</label>
+                    <input id="correo" name="correo" type="email" placeholder="nombre@correo.com" required>
+                </div>
 
-            <button type="submit">Enviar mensaje</button>
-        </form>
+                <div class="form-field">
+                    <label for="asunto">Asunto</label>
+                    <input id="asunto" name="asunto" type="text" placeholder="¿En qué podemos ayudarte?" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" placeholder="Escribe tu mensaje..." required></textarea>
+                </div>
+
+                <button type="submit">Enviar mensaje</button>
+            </form>
+        </div>
     </section>
 
-    <footer>
-        <p>© 2026 MiSitio</p>
+    <footer class="site-footer">
+        <span class="footer-brand">ServiTech<span>.</span></span>
+        <p>© 2026 ServiTech. Hecho en Colombia.</p>
     </footer>
-
 </body>
 </html>
