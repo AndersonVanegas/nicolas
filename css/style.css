@@ -1,0 +1,72 @@
+
+body {
+    font-family: Arial;
+    background-color: #F1F5F9;
+    margin: 0;
+}
+
+header {
+    background-color: #1E3A5F;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+main {
+    background-image: 
+        linear-gradient(rgba(15, 23, 42, 0.65), rgba(15, 23, 42, 0.65)),
+        url("https://www.osxcar.com/images/hero/heading_image_project.webp");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+    text-align: center;
+    padding: 100px 60px;
+}
+.tarjeta img{
+    width: 100px;
+    height: 100px;
+}
+nav a {
+    color: #E2E8F0;
+    margin: 10px;
+}
+
+main {
+    background-color: #FFFFFF;
+    text-align: center;
+    padding: 60px;
+}
+
+button {
+    background-color: #0EA5E9;
+    color: white;
+    padding: 12px;
+    border: none;
+}
+
+section {
+    text-align: center;
+    padding: 30px;
+}
+
+.tarjetas {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.tarjeta {
+    background-color: #FFFFFF;
+    padding: 20px;
+    border: 1px solid #CBD5E1;
+    width: 200px;
+}
+
+footer {
+    background-color: #0F172A;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
