@@ -273,9 +273,9 @@ a {
     justify-content: center;
     background-color: #F5F8FB;
     border-radius: 9px;
-    height: 205px;
+    min-height: 205px;
     margin-bottom: 18px;
-    overflow: hidden;
+    padding: 10px;
 }
 
 .product-image img {
